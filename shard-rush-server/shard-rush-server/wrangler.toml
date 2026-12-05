@@ -1,0 +1,15 @@
+name = "shard-rush-server"
+main = "src/index.js"
+compatibility_date = "2024-01-01"
+
+[[durable_objects.bindings]]
+name = "SHARD_ROOM"
+class_name = "ShardRoom"
+
+[[durable_objects.bindings]]
+name = "SHARD_QUEUE"
+class_name = "ShardQueue"
+
+[[migrations]]
+tag = "v1"
+new_classes = ["ShardRoom", "ShardQueue"]
