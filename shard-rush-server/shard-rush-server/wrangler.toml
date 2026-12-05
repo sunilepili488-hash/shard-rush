@@ -12,4 +12,4 @@ class_name = "ShardQueue"
 
 [[migrations]]
 tag = "v1"
-new_classes = ["ShardRoom", "ShardQueue"]
+new_sqlite_classes = ["ShardRoom", "ShardQueue"]
